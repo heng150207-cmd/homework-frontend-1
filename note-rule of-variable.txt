@@ -1,0 +1,24 @@
+the rule of declare variable
+1, can use with letter, $, _
+ex:
+let amount = 100;
+let _amount = 300;
+let $amount = 400;
+
+2, can not declare start with nummber
+ex:
+let 2a="hello" ❌
+
+3, case-sensitive
+ex:
+let a = 10;
+let A = "hello";
+
+4, can not use with keyword
+ex:
+let new="hi"; ❌
+
+5, meaningful variable add case-sensitive style(camelCase) 
+ex:
+let nameStudent = "luffy";
+let x = 1000; not recommendation
